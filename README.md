@@ -224,17 +224,3 @@ n8n Integration → ✅ Optional webhook support added
 🎯 Ready for submission / hosting on Vercel
 
 
----
-
-## 💬 Short Summary for You (Viva use karne ke liye)
-
-> “Mera assignment ek full authentication system hai jo Next.js App Router pe based hai.  
-> Signup aur login JWT + cookies ke through secure hain.  
-> Dashboard protected route hai.  
-> maine optional n8n webhook integration bhi add kiya hai — jisse agar webhook URL diya jaye, to har new signup pe n8n automation (like email/slack message) trigger ho sakta hai.”
-
----
-
-Bhai ye README tu seedha `README.md` file me paste kar de  
-aur GitHub pe push kar de 💪  
-Phir agar chahe to mai tujhe ek **perfect Vercel deployment setup + sample environmen
